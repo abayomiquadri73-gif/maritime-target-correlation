@@ -1,0 +1,5 @@
+Ship type,Shift correction,PyTorch model,Pairs
+"Moving, fresh report",0.993,0.999,3265
+"Moving, old report",0.914,0.956,3657
+"Still, fresh report",0.964,0.974,303
+"Still, old report",0.931,0.953,1157
